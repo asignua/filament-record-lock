@@ -1,10 +1,13 @@
 # Filament Record Lock
 
 [![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/badges/StandWithUkraine.svg)](https://stand-with-ukraine.pp.ua)
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/asignua/filament-record-lock.svg?style=flat-square)](https://packagist.org/packages/asignua/filament-record-lock)
+[![Tests](https://img.shields.io/github/actions/workflow/status/asignua/filament-record-lock/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/asignua/filament-record-lock/actions/workflows/tests.yml)
+[![Total Downloads](https://img.shields.io/packagist/dt/asignua/filament-record-lock.svg?style=flat-square)](https://packagist.org/packages/asignua/filament-record-lock)
+[![License](https://img.shields.io/packagist/l/asignua/filament-record-lock.svg?style=flat-square)](https://github.com/asignua/filament-record-lock/blob/main/LICENSE.md)
+[![Plumb score](https://plumbphp.dev/badges/asignua/filament-record-lock/composite.svg)](https://plumbphp.dev/asignua/filament-record-lock)
 
 <img class="filament-hidden" src="https://raw.githubusercontent.com/asignua/filament-record-lock/v1.0.0/art/cover.jpg" alt="Filament Record Lock">
-
-[![Tests](https://img.shields.io/github/actions/workflow/status/asignua/filament-record-lock/tests.yml?branch=main&label=tests)](https://github.com/asignua/filament-record-lock/actions/workflows/tests.yml)
 
 One editor per record. When someone opens a record for editing, Record Lock holds it for them, renews the hold while the
 page is open, and gives it back when they save or leave. A second person who opens the same record gets a blocking notice
@@ -405,6 +408,8 @@ See [CHANGELOG.md](CHANGELOG.md).
 - [Themes](https://filamentphp.com/plugins/asign-themes) — per-user and per-panel colour themes
 
 All plugins: <https://filamentphp.com/plugins?q=asign>
+
+Catalogue of free and commercial plugins: <https://asign.tech/en/plugins>
 
 ## License
 
