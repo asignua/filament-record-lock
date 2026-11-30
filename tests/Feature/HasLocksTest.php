@@ -24,7 +24,7 @@ class HasLocksTest extends TestCase
         $this->assertTrue($article->isLockedByCurrentUser());
         $this->assertTrue($article->lockCreatedByCurrentUser());
         $this->assertFalse($article->hasExpiredLock());
-        $this->assertSame(auth()->id(), (int) $article->resourceLock->user_id);
+        $this->assertSame((string) auth()->id(), $article->resourceLock->user_id);
         $this->assertTrue($article->recordLock->is($article->resourceLock));
 
         $this->assertTrue($article->unlock());

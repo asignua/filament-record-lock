@@ -387,6 +387,10 @@ Log in at `/admin` as `emma@example.com` / `password` (may unlock and opens "Rec
 The package ships [Laravel Boost](https://laravel.com/docs/boost) guidelines (`resources/boost/guidelines/core.blade.php`) so a
 coding agent wires it up correctly.
 
+## UUID / ULID keys
+
+Locked records and lock holders are stored by string keys (`lockable_id` and `user_id` are `string(64)`, no foreign keys), so records and users with `HasUuids`, `HasUlids` or any other string key work exactly like integer ones. Nothing to configure and no migration: existing installs keep their table as it is.
+
 ## Testing
 
 ```bash
@@ -394,6 +398,12 @@ composer install
 vendor/bin/phpunit
 vendor/bin/phpstan analyse --memory-limit=1G
 vendor/bin/pint --test
+```
+
+The suite also runs with UUID user keys (the CI does both):
+
+```bash
+FILAMENT_RECORD_LOCK_TEST_USER_KEY=uuid vendor/bin/phpunit
 ```
 
 ## Changelog
