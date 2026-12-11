@@ -29,7 +29,7 @@ plugin methods, so a project moves over by swapping a namespace (see [Migrating 
 
 ## Screenshots
 
-![The blocking notice](https://raw.githubusercontent.com/asignua/filament-record-lock/v1.0.0/art/locked-notice.jpg)
+![The notice shown when another user is editing the record, with Unlock and edit, View read-only and Back to list buttons](https://raw.githubusercontent.com/asignua/filament-record-lock/v1.0.0/art/locked-notice.jpg)
 
 Dark mode follows the panel:
 
